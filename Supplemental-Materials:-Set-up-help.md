@@ -1,8 +1,6 @@
-# Supplemental Materials: Set up help
+# Alternative set up instructions
 
-## Alternative set up instructions
-
-### Podman instructions as an alternative to docker
+## Podman instructions as an alternative to docker
 
 If for some reason you are not able to use docker, [podman](https://podman.io/) can be used as an alternative.
 ```
